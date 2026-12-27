@@ -47,6 +47,7 @@ def test_error_stats_exclude_zero_reference_from_relative_error():
     ([[1, 2]], "shape"),
     ([1, np.nan], "nan"),
     ([1, np.inf], "inf"),
+    ([1, -np.inf], "inf"),
     ([1.25, 1.5], None),
     ([1, 2.75], "tolerance"),
 ])
